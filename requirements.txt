@@ -1,0 +1,8 @@
+# The recordings, the validator and the importer target Craftax 1.6.1.
+craftax==1.6.1
+jax
+numpy
+pygame
+pillow
+zstandard
+imageio-ffmpeg    # video export only

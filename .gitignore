@@ -1,0 +1,11 @@
+# Created by the tools
+processed_data/
+reports/
+recordings/
+recorder_config.json
+*.tmp
+*.mp4
+__pycache__/
+*.pyc
+.venv/
+venv/

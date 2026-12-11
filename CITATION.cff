@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use the recorder, the validator or the sample games, please cite this software."
+type: software
+title: "Craftax recorder and validator"
+abstract: >-
+  A recorder for human play of Craftax that keeps the full game state behind
+  every key press, an importer that renders the agent's view and checks every
+  transition, and a rule-based validator that decides whether each press
+  changed anything.
+authors:
+  - family-names: Hadavi
+    given-names: Nima
+    affiliation: University of Eastern Finland
+version: 1.0.0
+date-released: 2026-12-11
+license: MIT
+repository-code: "https://github.com/crimsonima/craftax-recorder"
+url: "https://crimsonima.github.io/craftax/"
+keywords:
+  - Craftax
+  - human demonstrations
+  - imitation learning
+  - inverse dynamics models
+  - action labels
+  - data validation
+references:
+  - type: conference-paper
+    title: "Craftax: A Lightning-Fast Benchmark for Open-Ended Reinforcement Learning"
+    authors:
+      - family-names: Matthews
+        given-names: Michael
+      - family-names: Beukman
+        given-names: Michael
+      - family-names: Ellis
+        given-names: Benjamin
+      - family-names: Samvelyan
+        given-names: Mikayel
+      - family-names: Jackson
+        given-names: Matthew
+      - family-names: Coward
+        given-names: Samuel
+      - family-names: Foerster
+        given-names: Jakob
+    collection-title: "International Conference on Machine Learning (ICML)"
+    year: 2024

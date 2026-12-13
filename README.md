@@ -14,6 +14,8 @@ I built it to study ineffective actions in inverse dynamics models. Eleven playe
 **[Project page with an interactive replay](https://crimsonima.github.io/craftax/)**  
 [Player handbook](https://github.com/crimsonima/Craftax-Player-Guide), the guide the study's players followed
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25127092.svg)](https://doi.org/10.5281/zenodo.25127092)
+
 ## Try it
 
 The repository includes three complete games I recorded myself, in `data_main/`.
@@ -83,7 +85,7 @@ The recording format and the output files are described in [docs/file-format.md]
 
 ## Cite
 
-If you use the recorder, the validator or the sample games, please cite the software (GitHub's "Cite this repository" button gives the same entry from [CITATION.cff](CITATION.cff)). A paper on the study is in preparation.
+If you use the recorder, the validator or the sample games, please cite the software, archived on Zenodo as [10.5281/zenodo.25127092](https://doi.org/10.5281/zenodo.25127092). GitHub's "Cite this repository" button gives the same entry from [CITATION.cff](CITATION.cff). A paper on the study is in preparation.
 
 ```bibtex
 @software{hadavi_craftax_recorder_2026,
@@ -91,6 +93,7 @@ If you use the recorder, the validator or the sample games, please cite the soft
   title   = {Craftax recorder and validator},
   year    = {2026},
   version = {1.0.0},
+  doi     = {10.5281/zenodo.25127092},
   url     = {https://github.com/crimsonima/craftax-recorder}
 }
 ```

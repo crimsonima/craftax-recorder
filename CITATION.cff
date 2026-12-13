@@ -12,7 +12,8 @@ authors:
     given-names: Nima
     affiliation: University of Eastern Finland
 version: 1.0.0
-date-released: 2026-12-11
+date-released: 2026-12-12
+doi: 10.5281/zenodo.25127092
 license: MIT
 repository-code: "https://github.com/crimsonima/craftax-recorder"
 url: "https://crimsonima.github.io/craftax/"
